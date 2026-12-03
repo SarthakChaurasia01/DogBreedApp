@@ -1,5 +1,6 @@
+
 streamlit==1.35.0
 tensorflow==2.15.0
-pillow
-pandas
-numpy
+numpy==1.26.4
+pandas==2.2.3
+Pillow==10.4.0
